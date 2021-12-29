@@ -1,0 +1,1 @@
+![DB 스키마](https://user-images.githubusercontent.com/77206786/147671066-a49532c0-b8f4-4833-8596-38a775351231.png)
