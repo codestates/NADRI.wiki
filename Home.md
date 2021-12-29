@@ -34,12 +34,12 @@ Welcome to the NADRI wiki!
 ### Backend
 <div>
 <img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">    
+<img src="https://img.shields.io/badge/express-000000?style=for-the-badge&logo=express&logoColor=white">    
 <img src="https://img.shields.io/badge/sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white">    
 <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white">    
-
 <img src="https://img.shields.io/badge/json web token-000000?style=for-the-badge&logo=JSON Web Tokens&logoColor=white">    
-<img src="https://img.shields.io/badge/oauth-000000?style=for-the-badge&logo=oauth&logoColor=white">  
 <img src="https://img.shields.io/badge/multer-F2A34D?style=for-the-badge&logo=multer&logoColor=white">  
+<img src="https://img.shields.io/badge/oauth-000000?style=for-the-badge&logo=oauth&logoColor=white">  
 <img src="https://img.shields.io/badge/nodemailer-22A3D7?style=for-the-badge&logo=nodemailer&logoColor=white">  
 </div>
 
