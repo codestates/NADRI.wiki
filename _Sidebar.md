@@ -1,6 +1,6 @@
 <br>
 
-[홈](https://https://github.com/codestates/NADRI/wiki) 🏠
+[홈](https://github.com/codestates/NADRI/wiki) 🏠
 
 ---
 팀 🤝
