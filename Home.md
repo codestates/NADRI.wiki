@@ -13,9 +13,37 @@ Welcome to the NADRI wiki!
 - 나만 아는 숨겨진 휴식처를 사진과 함께 저장하고 공유할 수 있습니다.
 
 ## Stack
+### Common
+<div>
+<img src="https://img.shields.io/badge/axios-7E3E8D?style=for-the-badge&logo=axios&logoColor=white">  
+<img src="https://img.shields.io/badge/kakao api-FFCD00?style=for-the-badge&logo=kakao&logoColor=black">    
+<img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">    
+</div>
+
 ### Frontend
-> React, CSS, Styled-Component, Javascript, Redux, Axios
+<div>
+<img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">    
+<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">    
+<img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">    
+<img src="https://img.shields.io/badge/styled compoents-DB7093?style=for-the-badge&logo=styled-components&logoColor=white">    
+<img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">    
+<img src="https://img.shields.io/badge/redux-764ABC?style=for-the-badge&logo=redux&logoColor=white">    
+<img src="https://img.shields.io/badge/react router-CA4245?style=for-the-badge&logo=React Router&logoColor=white">    
+</div>
+
 ### Backend
-> Node.js, Sequelize, OAuth, MySQL, Mutter, JWT, Express, Nodemailer
+<div>
+<img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white">    
+<img src="https://img.shields.io/badge/sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white">    
+<img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white">    
+
+<img src="https://img.shields.io/badge/json web token-000000?style=for-the-badge&logo=JSON Web Tokens&logoColor=white">    
+<img src="https://img.shields.io/badge/oauth-000000?style=for-the-badge&logo=oauth&logoColor=white">  
+<img src="https://img.shields.io/badge/multer-F2A34D?style=for-the-badge&logo=multer&logoColor=white">  
+<img src="https://img.shields.io/badge/nodemailer-22A3D7?style=for-the-badge&logo=nodemailer&logoColor=white">  
+</div>
+
 ### Deploy
-> Amazon AWS
+<div>
+<img src="https://img.shields.io/badge/amazon aws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">    
+</div>
