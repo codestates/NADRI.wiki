@@ -11,7 +11,7 @@
 
 기획 📈
   - 🤲 [요구사항](https://github.com/codestates/NADRI/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
-  - 📊 [DB 스키마]()
+  - 📊 [DB 스키마](https://github.com/codestates/NADRI/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
   - 👨‍🎨 [와이어프레임 (외부링크)](https://www.figma.com/file/GTGdlQ4ZfyX4zflv3qW1qX/NADRI?node-id=0%3A1)
   - 📨 [API 문서 (외부링크)](https://localhost-5.gitbook.io/untitled/api/auth)
   - 🛠 [기술 스택]()
