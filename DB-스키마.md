@@ -1,1 +1,1 @@
-![DB 스키마](https://user-images.githubusercontent.com/77206786/147722852-06f4c79b-c7db-4330-aebe-4c34665c372c.png)
+![DB 스키마](https://user-images.githubusercontent.com/77206786/147723153-94e20387-8d2e-43e7-b04d-1926b50ca89d.png)
