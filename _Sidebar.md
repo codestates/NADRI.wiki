@@ -13,6 +13,7 @@
   - 🤲 [요구사항](https://github.com/codestates/NADRI/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
   - 📊 [DB 스키마](https://github.com/codestates/NADRI/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
   - 👨‍🎨 [와이어프레임 (외부링크)](https://www.figma.com/file/GTGdlQ4ZfyX4zflv3qW1qX/NADRI?node-id=0%3A1)
+  - 🖌 [플로우 차트 (외부링크)]((https://miro.com/app/board/uXjVOYL1SGM=/?invite_link_id=688206967644))
   - 📨 [API 문서 (외부링크)](https://localhost-5.gitbook.io/nadri/api/auth)
   - 🏰 [아키텍쳐 다이어그램](https://github.com/codestates/NADRI/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
   - 🛠 [기술 스택](https://github.com/codestates/NADRI/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
