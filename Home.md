@@ -6,7 +6,7 @@ Welcome to the NADRI wiki!
 마음 속 휴식처를 공유해 보세요!
 
 ## Logo
-![NADRI](https://user-images.githubusercontent.com/84123052/149291470-271a7ba4-a379-4461-a5d0-fcb27fe87b5a.png)
+![nadri-header-img](https://user-images.githubusercontent.com/84123052/150582631-f87713fc-5456-453e-a4f6-0f98da716e4a.png)
 
 ## Feature
 - 동네 사람들이 추천하는 주변의 숨겨진 휴식처를 찾아볼 수 있습니다.
