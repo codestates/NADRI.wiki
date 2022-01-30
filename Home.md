@@ -46,5 +46,6 @@
 <div>
 <img src="https://img.shields.io/badge/amazon aws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">    
 </div>
+<br />
 
-## 👉 [Notion](https://codestates.notion.site/16-localHost-NADRI-4250da31af2e4a7ab4b5d1a7dae65c13)
+### 👉 [Notion](https://codestates.notion.site/16-localHost-NADRI-4250da31af2e4a7ab4b5d1a7dae65c13)
