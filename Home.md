@@ -1,4 +1,3 @@
-Welcome to the NADRI wiki!
 
 ## About
 코로나 때문에 집에만 오래 머물렀던 분들,    
